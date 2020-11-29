@@ -1,6 +1,6 @@
 Welcome to the Winpin_Team4_ASE wiki!
 
-# Welcome to Winpin - [Application URL](winpin-express.mybluemix.net)
+# Welcome to Winpin
 
 An online UWindsor events platform where you can participate in events as well as create engaging virtual events. 
 
